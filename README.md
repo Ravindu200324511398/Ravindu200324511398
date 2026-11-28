@@ -62,12 +62,7 @@
 <a href="https://www.w3.org/WAI/"><img src="assets/tech-9.svg" height="40" alt="UI Design" /></a>
 </p>
 
-| Area | Technologies & skills |
-| :--- | :--- |
-| Backend | Java, Spring Boot, REST API development |
-| Frontend & desktop | React, JavaFX, UI design |
-| Data | MongoDB, MySQL, JDBC |
-| Foundations | Object-oriented programming, data structures, algorithms |
+<p align="center"><img src="assets/tech-stack-grid.svg" width="100%" alt="Tech Stack breakdown across Backend, Frontend, Data, and Foundations" /></p>
 
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
