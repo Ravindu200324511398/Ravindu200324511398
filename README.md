@@ -27,7 +27,7 @@
   <a href="https://www.linkedin.com/in/ravindu-saranga/"><img src="assets/linkedin.svg" height="36" alt="Connect with me on LinkedIn" /></a>
 </p>
 
-<p align="right"><a href="#top">↑ Back to top</a></p>
+<p align="right"><a href="#top"><img src="assets/back-to-top.svg" height="28" alt="Back to top" /></a></p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -43,7 +43,7 @@
 <a href="https://github.com/Ravindu200324511398"><img src="assets/github.svg" height="40" alt="Github" /></a>
 </p>
 
-<p align="right"><a href="#top">↑ Back to top</a></p>
+<p align="right"><a href="#top"><img src="assets/back-to-top.svg" height="28" alt="Back to top" /></a></p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -65,7 +65,7 @@
 <p align="center"><img src="assets/tech-stack-grid.svg" width="100%" alt="Tech Stack breakdown across Backend, Frontend, Data, and Foundations" /></p>
 
 
-<p align="right"><a href="#top">↑ Back to top</a></p>
+<p align="right"><a href="#top"><img src="assets/back-to-top.svg" height="28" alt="Back to top" /></a></p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -75,7 +75,7 @@
 <p align="center"><img src="assets/streak.svg" width="100%" alt="Contribution streaks over the last year" /></p>
 
 
-<p align="right"><a href="#top">↑ Back to top</a></p>
+<p align="right"><a href="#top"><img src="assets/back-to-top.svg" height="28" alt="Back to top" /></a></p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -92,7 +92,7 @@ Language sizes cover your public, non-fork repositories. The commit chart groups
 </details>
 
 
-<p align="right"><a href="#top">↑ Back to top</a></p>
+<p align="right"><a href="#top"><img src="assets/back-to-top.svg" height="28" alt="Back to top" /></a></p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -101,7 +101,7 @@ Language sizes cover your public, non-fork repositories. The commit chart groups
 <p align="center"><img src="assets/contribution-snake.svg" width="100%" alt="Animated snake following Ravindu's GitHub contribution calendar" /></p>
 
 
-<p align="right"><a href="#top">↑ Back to top</a></p>
+<p align="right"><a href="#top"><img src="assets/back-to-top.svg" height="28" alt="Back to top" /></a></p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -119,4 +119,4 @@ If a project helps you, give it a star, share feedback, or follow along as I bui
 
 <img src="assets/footer.svg" width="100%" alt="Keep learning. Keep building. — Ravindu Saranga" />
 
-<p align="right"><a href="#top">↑ Back to top</a></p>
+<p align="right"><a href="#top"><img src="assets/back-to-top.svg" height="28" alt="Back to top" /></a></p>
