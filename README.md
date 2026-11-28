@@ -3,10 +3,19 @@
 <p align="center"><img src="assets/profile-23.gif" alt="Ravindu Saranga — animated ASCII portrait and full stack developer profile" width="1200" /></p>
 
 <p align="center">
-  <a href="#about-me">ABOUT</a> · <a href="#connect-with-me">CONNECT</a> · <a href="#tech-stack">TECH STACK</a> · <a href="#github-stats">STATS</a> · <a href="#language-insights">LANGUAGES</a> · <a href="#contribution-snake">SNAKE</a> · <a href="#support-my-work">SUPPORT</a>
+  <a href="#about-me"><img src="assets/nav-about.svg" height="32" alt="About" /></a>
+  <a href="#connect-with-me"><img src="assets/nav-connect.svg" height="32" alt="Connect" /></a>
+  <a href="#tech-stack"><img src="assets/nav-stack.svg" height="32" alt="Tech Stack" /></a>
+  <a href="#github-stats"><img src="assets/nav-stats.svg" height="32" alt="Stats" /></a>
+  <a href="#language-insights"><img src="assets/nav-languages.svg" height="32" alt="Languages" /></a>
+  <a href="#contribution-snake"><img src="assets/nav-snake.svg" height="32" alt="Snake" /></a>
+  <a href="#support-my-work"><img src="assets/nav-support.svg" height="32" alt="Support" /></a>
 </p>
 
-<p align="center"><a href="https://www.linkedin.com/in/ravindu-saranga/">LinkedIn</a> · <a href="https://github.com/Ravindu200324511398?tab=repositories">Explore my repositories</a></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ravindu-saranga/"><img src="assets/cta-linkedin.svg" height="36" alt="LinkedIn Profile" /></a>
+  <a href="https://github.com/Ravindu200324511398?tab=repositories"><img src="assets/cta-repos.svg" height="36" alt="Explore my repositories" /></a>
+</p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
