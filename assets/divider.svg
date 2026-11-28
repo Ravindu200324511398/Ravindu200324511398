@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="30" viewBox="0 0 1000 30"><defs><linearGradient id="g"><stop stop-color="#b0e56b"/><stop offset="1" stop-color="#38d9dc"/></linearGradient></defs><path d="M4 6v15h430l16-8h100l16 8h430V6" fill="none" stroke="url(#g)"/><rect x="495" y="8" width="10" height="10" transform="rotate(45 500 13)" fill="#b0e56b"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="24" viewBox="0 0 1000 24">
+  <defs>
+    <linearGradient id="gA" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1518" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#b0e56b"/>
+      <stop offset="50%" stop-color="#38d9dc"/>
+      <stop offset="80%" stop-color="#71c9fa"/>
+      <stop offset="100%" stop-color="#0d1518" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b0e56b" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e4eee0" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38d9dc" stop-opacity="0"/>
+      <animate attributeName="x1" values="-30%;100%" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;130%" dur="3.2s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="11" width="1000" height="2" rx="1" fill="url(#gA)"/>
+  <rect x="0" y="10" width="1000" height="4" rx="2" fill="url(#pulse)"/>
+  <circle cx="500" cy="12" r="4" fill="#38d9dc"/>
+</svg>
