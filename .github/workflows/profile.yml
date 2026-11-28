@@ -29,6 +29,8 @@ jobs:
           github_user_name: Ravindu200324511398
           outputs: |
             assets/contribution-snake.svg?color_snake=%2338d9dc&color_dots=%230d1518,%232d482b,%23577538,%238bb94f,%23b0e56b
+      - name: Wrap contribution snake in terminal card
+        run: python3 scripts/wrap_snake.py
       - name: Commit generated visuals
         run: |
           git config user.name 'github-actions[bot]'
