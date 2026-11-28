@@ -12,15 +12,11 @@
 
 ## About Me
 
-### Hi, I'm Ravindu Saranga
+<p align="center"><img src="assets/about-me.svg" width="100%" alt="About Ravindu Saranga — Full Stack Developer" /></p>
 
-I'm a **Full Stack Developer** based in Galle, Sri Lanka. I build web applications with **Java, Spring Boot, React, and MongoDB**, including REST APIs and React frontends.
-
-- **Education:** Studying BSc (Hons) in Information Technology at the University of Moratuwa (2025–2029).
-- **Training:** Comprehensive Master Java Development (CMJD) at IJSE — Institute of Software Engineering.
-- **Skills:** Java, Spring Boot, React, MongoDB, MySQL, REST API development, JavaFX, JDBC, object-oriented programming, and UI design.
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/ravindu-saranga/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/ravindu-saranga/"><img src="assets/linkedin.svg" height="36" alt="Connect with me on LinkedIn" /></a>
+</p>
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 

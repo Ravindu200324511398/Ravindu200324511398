@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img">
+  <title>About Me — Ravindu Saranga</title>
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="998" height="358" rx="14" fill="#0d1518" stroke="#304532" stroke-width="1.5"/>
+
+  <!-- Terminal Header Bar -->
+  <path d="M1 15 Q1 1 15 1 H985 Q999 1 999 15 V44 H1 Z" fill="#091012"/>
+  <line x1="1" y1="44" x2="999" y2="44" stroke="#223325" stroke-width="1"/>
+  <circle cx="24" cy="23" r="5" fill="#b0e56b"/>
+  <circle cx="42" cy="23" r="5" fill="#38d9dc"/>
+  <circle cx="60" cy="23" r="5" fill="#71c9fa"/>
+  <text x="82" y="27" font-family="monospace" font-size="12" fill="#8baca5" letter-spacing="1.5">~/ravindu/about-me.md</text>
+
+  <!-- Location Badge -->
+  <rect x="795" y="11" width="182" height="24" rx="12" fill="#13211a" stroke="#304532"/>
+  <text x="886" y="27" text-anchor="middle" font-family="monospace" font-size="11" fill="#b0e56b" letter-spacing="1">GALLE, SRI LANKA</text>
+
+  <!-- Greeting & Bio -->
+  <text x="32" y="88" font-family="monospace" font-size="25" font-weight="bold" fill="#e4eee0">Hi, I'm Ravindu Saranga</text>
+  <text x="32" y="115" font-family="monospace" font-size="14" fill="#b0e56b">Full Stack Developer  •  Java  •  Spring Boot  •  React  •  MongoDB</text>
+  <text x="32" y="146" font-family="monospace" font-size="13.5" fill="#b7cbc4">I build end-to-end web applications, clean REST APIs, and responsive React frontends.</text>
+
+  <!-- 3 Info Cards -->
+  <!-- Card 1: Education -->
+  <rect x="32" y="176" width="300" height="148" rx="10" fill="#091012" stroke="#263b2a"/>
+  <rect x="32" y="176" width="300" height="4" rx="2" fill="#b0e56b"/>
+  <text x="50" y="206" font-family="monospace" font-size="11" font-weight="bold" fill="#b0e56b" letter-spacing="2">EDUCATION</text>
+  <text x="50" y="236" font-family="monospace" font-size="13" font-weight="bold" fill="#e4eee0">BSc (Hons) in IT</text>
+  <text x="50" y="260" font-family="monospace" font-size="12" fill="#8baca5">University of Moratuwa</text>
+  <text x="50" y="284" font-family="monospace" font-size="12" fill="#71c9fa">2025 – 2029</text>
+
+  <!-- Card 2: Training -->
+  <rect x="350" y="176" width="300" height="148" rx="10" fill="#091012" stroke="#263b2a"/>
+  <rect x="350" y="176" width="300" height="4" rx="2" fill="#38d9dc"/>
+  <text x="368" y="206" font-family="monospace" font-size="11" font-weight="bold" fill="#38d9dc" letter-spacing="2">TRAINING</text>
+  <text x="368" y="236" font-family="monospace" font-size="13" font-weight="bold" fill="#e4eee0">Master Java Dev (CMJD)</text>
+  <text x="368" y="260" font-family="monospace" font-size="12" fill="#8baca5">IJSE — Institute of</text>
+  <text x="368" y="280" font-family="monospace" font-size="12" fill="#8baca5">Software Engineering</text>
+
+  <!-- Card 3: Core Skills -->
+  <rect x="668" y="176" width="300" height="148" rx="10" fill="#091012" stroke="#263b2a"/>
+  <rect x="668" y="176" width="300" height="4" rx="2" fill="#71c9fa"/>
+  <text x="686" y="206" font-family="monospace" font-size="11" font-weight="bold" fill="#71c9fa" letter-spacing="2">CORE SKILLS</text>
+  <text x="686" y="236" font-family="monospace" font-size="12.5" fill="#e4eee0">Java • Spring Boot • React</text>
+  <text x="686" y="260" font-family="monospace" font-size="12.5" fill="#e4eee0">MongoDB • MySQL • JDBC</text>
+  <text x="686" y="284" font-family="monospace" font-size="12" fill="#8baca5">REST APIs • JavaFX • OOP • UI</text>
+</svg>
