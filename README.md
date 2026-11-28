@@ -94,6 +94,8 @@
 <p align="center"><img src="assets/languages.svg" width="100%" alt="Most used languages by code size" /></p>
 <p align="center"><img src="assets/languages-commits.svg" width="49%" alt="Commit contributions grouped by repository primary language" /> <img src="assets/languages-repos.svg" width="49%" alt="Repositories grouped by primary language" /></p>
 
+<p align="left"><img src="assets/charts-summary.svg" height="30" alt="How these charts are calculated" /></p>
+
 <p align="center"><img src="assets/charts-note.svg" width="100%" alt="How these charts are calculated" /></p>
 
 
