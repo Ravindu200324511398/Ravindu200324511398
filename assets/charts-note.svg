@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="164" viewBox="0 0 1000 164" role="img">
+  <title>How these charts are calculated</title>
+  <rect x="1" y="1" width="998" height="162" rx="12" fill="#0d1518" stroke="#304532" stroke-width="1.2"/>
+  <rect x="1" y="1" width="5" height="162" rx="2.5" fill="#38d9dc"/>
+  <text x="26" y="32" font-family="monospace" font-size="11.5" font-weight="bold" fill="#38d9dc" letter-spacing="2">METHODOLOGY // HOW THESE CHARTS ARE CALCULATED</text>
+  <line x1="26" y1="44" x2="974" y2="44" stroke="#223325" stroke-width="1"/>
+  <text x="26" y="70" font-family="monospace" font-size="12.5" fill="#b0e56b">• Language Sizes:</text>
+  <text x="180" y="70" font-family="monospace" font-size="12.5" fill="#b7cbc4">Covers public, non-fork repositories using byte-based code composition.</text>
+  <text x="26" y="94" font-family="monospace" font-size="12.5" fill="#38d9dc">• Commit Chart:</text>
+  <text x="180" y="94" font-family="monospace" font-size="12.5" fill="#b7cbc4">Groups last-year commit contributions by each repository's primary language.</text>
+  <text x="26" y="118" font-family="monospace" font-size="12.5" fill="#71c9fa">• Repo Chart:</text>
+  <text x="180" y="118" font-family="monospace" font-size="12.5" fill="#b7cbc4">Counts public, non-fork repositories grouped by primary language.</text>
+  <text x="26" y="142" font-family="monospace" font-size="12.5" fill="#b8a1ed">• Streaks &amp; Sync:</text>
+  <text x="180" y="142" font-family="monospace" font-size="12.5" fill="#b7cbc4">Uses GitHub's last-year contribution calendar • Auto-refreshed via Actions.</text>
+</svg>

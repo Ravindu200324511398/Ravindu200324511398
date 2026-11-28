@@ -97,7 +97,7 @@
 <details>
 <summary>How these charts are calculated</summary>
 
-Language sizes cover your public, non-fork repositories. The commit chart groups GitHub-counted commit contributions from the last year by each repository's primary language; it does not identify the language of each changed line. The repository chart counts public, non-fork repositories. Streaks cover the contribution calendar's last-year window, using GitHub's contribution dates. Stats refresh through the included GitHub Actions workflow.
+<p align="center"><img src="assets/charts-note.svg" width="100%" alt="How these charts are calculated" /></p>
 
 </details>
 
@@ -129,7 +129,7 @@ Language sizes cover your public, non-fork repositories. The commit chart groups
 
 <p><img src="assets/sec-support.svg" width="100%" alt="SUPPORT MY WORK" /></p>
 
-If a project helps you, give it a star, share feedback, or follow along as I build.
+<p align="center"><img src="assets/support-banner.svg" width="100%" alt="If a project helps you, give it a star, share feedback, or follow along as I build." /></p>
 
 <p align="center"><a href="https://github.com/Ravindu200324511398?tab=repositories"><img src="assets/support.svg" height="40" alt="Explore and star my repositories" /></a></p>
 
