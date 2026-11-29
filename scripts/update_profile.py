@@ -8,7 +8,7 @@ from urllib.request import Request, urlopen
 USER='Ravindu200324511398'
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'assets'
-COLORS=['#b0e56b','#38d9dc','#71c9fa','#b8a1ed','#f4ce76','#ed9f86']
+COLORS=['#38d9dc','#60a5fa','#a78bfa','#22d3ee','#818cf8','#7dd3fc']
 def api(path, payload=None):
     token=os.environ['GH_TOKEN']
     req=Request('https://api.github.com/'+path, data=json.dumps(payload).encode() if payload else None, headers={'Authorization':'Bearer '+token,'Accept':'application/vnd.github+json','User-Agent':'ravindu-profile','Content-Type':'application/json'})
@@ -16,16 +16,16 @@ def api(path, payload=None):
     if isinstance(data,dict) and data.get('errors'): raise RuntimeError(str(data['errors']))
     return data
 
-def text(x,y,value,size=17,color='#e4eee0',anchor='start'):
+def text(x,y,value,size=17,color='#e6f4f8',anchor='start'):
     return f'<text x="{x}" y="{y}" font-family="monospace" font-size="{size}" fill="{color}" text-anchor="{anchor}">{escape(str(value))}</text>'
 
 def card(name,title,body,w=1000,h=260,subtitle=''):
     OUT.mkdir(exist_ok=True)
-    value=f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img"><title>{escape(title)}</title><rect x="1" y="1" width="{w-2}" height="{h-2}" rx="14" fill="#0d1518" stroke="#304532"/>'+text(28,38,title,20,'#b0e56b')+text(28,61,subtitle,11,'#8baca5')+body+'</svg>'
+    value=f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img"><title>{escape(title)}</title><rect x="1" y="1" width="{w-2}" height="{h-2}" rx="14" fill="#0c1824" stroke="#1e3a52"/>'+text(28,38,title,20,'#38d9dc')+text(28,61,subtitle,11,'#88a9be')+body+'</svg>'
     (OUT/(name+'.svg')).write_text(value)
 
 def placeholder(name,title,w=1000):
-    card(name,title,text(28,118,'Awaiting first GitHub Actions run',16)+text(28,151,'Activity data will appear after setup.',12,'#8baca5'),w,195)
+    card(name,title,text(28,118,'Awaiting first GitHub Actions run',16)+text(28,151,'Activity data will appear after setup.',12,'#88a9be'),w,195)
 
 def donut(name,title,counts,subtitle):
     entries=Counter({k:v for k,v in counts.items() if v>0}).most_common()
@@ -38,8 +38,8 @@ def donut(name,title,counts,subtitle):
             length=n/total*circum
             body+=f'<circle cx="123" cy="170" r="68" fill="none" stroke="{COLORS[i]}" stroke-width="24" stroke-dasharray="{length} {circum-length}" stroke-dashoffset="{-offset}" transform="rotate(-90 123 170)"/>'
             offset+=length
-            body+=f'<rect x="230" y="{97+i*27}" width="9" height="9" rx="2" fill="{COLORS[i]}"/>'+text(249,106+i*27,label[:17],12)+text(465,106+i*27,f'{n/total:.1%}',12,'#8baca5','end')
-        body+=text(123,166,'PUBLIC',11,'#8baca5','middle')+text(123,188,str(total) if total<10000 else 'CODE',19,'#e4eee0','middle')
+            body+=f'<rect x="230" y="{97+i*27}" width="9" height="9" rx="2" fill="{COLORS[i]}"/>'+text(249,106+i*27,label[:17],12)+text(465,106+i*27,f'{n/total:.1%}',12,'#88a9be','end')
+        body+=text(123,166,'PUBLIC',11,'#88a9be','middle')+text(123,188,str(total) if total<10000 else 'CODE',19,'#e6f4f8','middle')
     card(name,title,body,500,280,subtitle)
 
 def streaks(days):
@@ -84,14 +84,14 @@ def main():
     body=''
     for i,(label,n) in enumerate(values):
         x=30+(i%3)*325; y=107+(i//3)*88
-        body+=text(x,y,label,13,'#8baca5')+text(x,y+39,f'{n:,}',30,COLORS[i%3])
+        body+=text(x,y,label,13,'#88a9be')+text(x,y+39,f'{n:,}',30,COLORS[i%3])
     card('stats','Ravindu’s GitHub Stats',body,subtitle='Public GitHub activity • Updated '+stamp,h=280)
     days=[d for w in c['contributionCalendar']['weeks'] for d in w['contributionDays']]
     current,longest=streaks(days)
     body=''
     for i,(label,n) in enumerate([('Contributions / last year',c['contributionCalendar']['totalContributions']),('Current streak / days',current),('Longest streak / days',longest)]):
         x=30+i*325
-        body+=text(x,108,label,13,'#8baca5')+text(x,154,n,32,COLORS[i])
+        body+=text(x,108,label,13,'#88a9be')+text(x,154,n,32,COLORS[i])
     card('streak','Contribution Streak',body,h=190,subtitle='GitHub contribution calendar • Last-year window')
     # Horizontal language composition bar with an explicit byte-based denominator.
     entries=languages.most_common(8); total=sum(languages.values())

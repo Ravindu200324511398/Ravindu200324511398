@@ -1,39 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="290" viewBox="0 0 1000 290" role="img">
   <title>Tech Stack Breakdown — Ravindu Saranga</title>
   <!-- Outer Card -->
-  <rect x="1" y="1" width="998" height="288" rx="14" fill="#0d1518" stroke="#304532" stroke-width="1.5"/>
+  <rect x="1" y="1" width="998" height="288" rx="14" fill="#0c1824" stroke="#1e3a52" stroke-width="1.5"/>
 
   <!-- Header Bar -->
-  <path d="M1 15 Q1 1 15 1 H985 Q999 1 999 15 V40 H1 Z" fill="#091012"/>
-  <line x1="1" y1="40" x2="999" y2="40" stroke="#223325" stroke-width="1"/>
-  <text x="24" y="25" font-family="monospace" font-size="11.5" font-weight="bold" fill="#b0e56b" letter-spacing="2">STACK ARCHITECTURE</text>
-  <text x="976" y="25" text-anchor="end" font-family="monospace" font-size="11" fill="#8baca5">4 CORE AREAS</text>
+  <path d="M1 15 Q1 1 15 1 H985 Q999 1 999 15 V40 H1 Z" fill="#08111a"/>
+  <line x1="1" y1="40" x2="999" y2="40" stroke="#172d40" stroke-width="1"/>
+  <text x="24" y="25" font-family="monospace" font-size="11.5" font-weight="bold" fill="#38d9dc" letter-spacing="2">STACK ARCHITECTURE</text>
+  <text x="976" y="25" text-anchor="end" font-family="monospace" font-size="11" fill="#88a9be">4 CORE AREAS</text>
 
   <!-- Row 1 Left: Backend -->
-  <rect x="24" y="56" width="466" height="98" rx="10" fill="#091012" stroke="#263b2a"/>
-  <rect x="24" y="56" width="4" height="98" rx="2" fill="#b0e56b"/>
-  <text x="44" y="84" font-family="monospace" font-size="11" font-weight="bold" fill="#b0e56b" letter-spacing="2">BACKEND</text>
-  <text x="44" y="114" font-family="monospace" font-size="14" font-weight="bold" fill="#e4eee0">Java  •  Spring Boot  •  REST APIs</text>
-  <text x="44" y="137" font-family="monospace" font-size="11.5" fill="#8baca5">Server-side architecture &amp; API development</text>
+  <rect x="24" y="56" width="466" height="98" rx="10" fill="#08111a" stroke="#193247"/>
+  <rect x="24" y="56" width="4" height="98" rx="2" fill="#38d9dc"/>
+  <text x="44" y="84" font-family="monospace" font-size="11" font-weight="bold" fill="#38d9dc" letter-spacing="2">BACKEND</text>
+  <text x="44" y="114" font-family="monospace" font-size="14" font-weight="bold" fill="#e6f4f8">Java  •  Spring Boot  •  REST APIs</text>
+  <text x="44" y="137" font-family="monospace" font-size="11.5" fill="#88a9be">Server-side architecture &amp; API development</text>
 
   <!-- Row 1 Right: Frontend & Desktop -->
-  <rect x="510" y="56" width="466" height="98" rx="10" fill="#091012" stroke="#263b2a"/>
+  <rect x="510" y="56" width="466" height="98" rx="10" fill="#08111a" stroke="#193247"/>
   <rect x="510" y="56" width="4" height="98" rx="2" fill="#38d9dc"/>
   <text x="530" y="84" font-family="monospace" font-size="11" font-weight="bold" fill="#38d9dc" letter-spacing="2">FRONTEND &amp; DESKTOP</text>
-  <text x="530" y="114" font-family="monospace" font-size="14" font-weight="bold" fill="#e4eee0">React  •  JavaFX  •  UI Design</text>
-  <text x="530" y="137" font-family="monospace" font-size="11.5" fill="#8baca5">Interactive web &amp; desktop interfaces</text>
+  <text x="530" y="114" font-family="monospace" font-size="14" font-weight="bold" fill="#e6f4f8">React  •  JavaFX  •  UI Design</text>
+  <text x="530" y="137" font-family="monospace" font-size="11.5" fill="#88a9be">Interactive web &amp; desktop interfaces</text>
 
   <!-- Row 2 Left: Data -->
-  <rect x="24" y="170" width="466" height="98" rx="10" fill="#091012" stroke="#263b2a"/>
-  <rect x="24" y="170" width="4" height="98" rx="2" fill="#71c9fa"/>
-  <text x="44" y="198" font-family="monospace" font-size="11" font-weight="bold" fill="#71c9fa" letter-spacing="2">DATA &amp; PERSISTENCE</text>
-  <text x="44" y="228" font-family="monospace" font-size="14" font-weight="bold" fill="#e4eee0">MongoDB  •  MySQL  •  JDBC</text>
-  <text x="44" y="251" font-family="monospace" font-size="11.5" fill="#8baca5">Relational &amp; NoSQL database integration</text>
+  <rect x="24" y="170" width="466" height="98" rx="10" fill="#08111a" stroke="#193247"/>
+  <rect x="24" y="170" width="4" height="98" rx="2" fill="#60a5fa"/>
+  <text x="44" y="198" font-family="monospace" font-size="11" font-weight="bold" fill="#60a5fa" letter-spacing="2">DATA &amp; PERSISTENCE</text>
+  <text x="44" y="228" font-family="monospace" font-size="14" font-weight="bold" fill="#e6f4f8">MongoDB  •  MySQL  •  JDBC</text>
+  <text x="44" y="251" font-family="monospace" font-size="11.5" fill="#88a9be">Relational &amp; NoSQL database integration</text>
 
   <!-- Row 2 Right: Foundations -->
-  <rect x="510" y="170" width="466" height="98" rx="10" fill="#091012" stroke="#263b2a"/>
-  <rect x="510" y="170" width="4" height="98" rx="2" fill="#b8a1ed"/>
-  <text x="530" y="198" font-family="monospace" font-size="11" font-weight="bold" fill="#b8a1ed" letter-spacing="2">FOUNDATIONS</text>
-  <text x="530" y="228" font-family="monospace" font-size="14" font-weight="bold" fill="#e4eee0">OOP  •  Data Structures  •  Algorithms</text>
-  <text x="530" y="251" font-family="monospace" font-size="11.5" fill="#8baca5">Core computer science &amp; problem solving</text>
+  <rect x="510" y="170" width="466" height="98" rx="10" fill="#08111a" stroke="#193247"/>
+  <rect x="510" y="170" width="4" height="98" rx="2" fill="#a78bfa"/>
+  <text x="530" y="198" font-family="monospace" font-size="11" font-weight="bold" fill="#a78bfa" letter-spacing="2">FOUNDATIONS</text>
+  <text x="530" y="228" font-family="monospace" font-size="14" font-weight="bold" fill="#e6f4f8">OOP  •  Data Structures  •  Algorithms</text>
+  <text x="530" y="251" font-family="monospace" font-size="11.5" fill="#88a9be">Core computer science &amp; problem solving</text>
 </svg>

@@ -2,14 +2,14 @@
   <title>Keep learning. Keep building. — Ravindu Saranga</title>
   <defs>
     <linearGradient id="fg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#b0e56b"/>
+      <stop offset="0%" stop-color="#38d9dc"/>
       <stop offset="50%" stop-color="#38d9dc"/>
-      <stop offset="100%" stop-color="#71c9fa"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="998" height="118" rx="14" fill="#091012" stroke="#304532" stroke-width="1.5"/>
+  <rect x="1" y="1" width="998" height="118" rx="14" fill="#08111a" stroke="#1e3a52" stroke-width="1.5"/>
   <rect x="2" y="1" width="996" height="3" rx="1.5" fill="url(#fg)"/>
-  <text x="500" y="50" text-anchor="middle" fill="#b0e56b" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="3">KEEP LEARNING. KEEP BUILDING.</text>
-  <text x="500" y="78" text-anchor="middle" fill="#8baca5" font-family="monospace" font-size="12" letter-spacing="1.5">RAVINDU SARANGA  •  GALLE, SRI LANKA</text>
-  <text x="500" y="102" text-anchor="middle" fill="#4f6d58" font-family="monospace" font-size="10.5" letter-spacing="2">EOF  //  THANKS FOR VISITING</text>
+  <text x="500" y="50" text-anchor="middle" fill="#38d9dc" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="3">KEEP LEARNING. KEEP BUILDING.</text>
+  <text x="500" y="78" text-anchor="middle" fill="#88a9be" font-family="monospace" font-size="12" letter-spacing="1.5">RAVINDU SARANGA  •  GALLE, SRI LANKA</text>
+  <text x="500" y="102" text-anchor="middle" fill="#527894" font-family="monospace" font-size="10.5" letter-spacing="2">EOF  //  THANKS FOR VISITING</text>
 </svg>

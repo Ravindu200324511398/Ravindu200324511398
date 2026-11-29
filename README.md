@@ -123,7 +123,7 @@
 
 <img src="assets/quote.svg" width="100%" alt="Learn with curiosity. Build with purpose." />
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=Ravindu200324511398&label=PROFILE+VIEWS&color=76a842&style=flat-square" alt="Profile views" /></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=Ravindu200324511398&label=PROFILE+VIEWS&color=38d9dc&style=flat-square" alt="Profile views" /></p>
 
 <a id="support-my-work"></a>
 
